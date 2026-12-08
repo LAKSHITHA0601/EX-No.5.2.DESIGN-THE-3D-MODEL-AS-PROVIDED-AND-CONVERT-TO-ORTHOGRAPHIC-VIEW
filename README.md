@@ -48,7 +48,7 @@ To create orthographic view of given 3D model
 16. Finally, select the Isometric View and save the completed design.
 
 ## SKETHCES
-<img width="768" height="795" alt="Screenshot 2026-12-08 105934" src="https://github.com/user-attachments/assets/1cb800d0-ee5c-4552-9130-d878392d7b50" />
+<img width="747" height="717" alt="image" src="https://github.com/user-attachments/assets/b2bb7cea-07d5-45d6-afae-e65f2324de2a" />
 
 ## OUTPUT
 <img width="1073" height="751" alt="Screenshot 2026-12-08 114402" src="https://github.com/user-attachments/assets/408a4960-0f30-4945-826f-30cd45763a4d" />
